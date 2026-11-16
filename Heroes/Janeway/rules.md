@@ -267,7 +267,7 @@ SVG reference: [cards/command_training.svg](cards/command_training.svg)
 <div class="rule" data-rule="COMMAND TRAINING" style="text-align:center;">
 <div class="rule-title">COMMAND TRAINING</div>
 <div data-source-line="metadata" style="font-size:.95em;font-weight:700;color:#0099F6;margin-bottom:.7em;">Cost: <span class="icon" data-icon="cp.svg" data-value="1" style="width:1.312em;height:1.400em;"><img src="../../Shared/icons/cp.svg" alt="cp 1" width="28" height="28" /></span> | Main Phase Action</div>
-<div class="rule-line" data-source-line="rules" style="margin:.35em 0;">Gain <span class="icon" data-icon="command_codes.svg" style="width:1.400em;height:1.400em;"><img src="icons/command_codes.svg" alt="command codes" width="28" height="28" /></span>. You may spend an<br />additional <span class="icon numbered cp" data-icon="cp.svg" data-value="4" style="width:1.312em;height:1.400em;"><img src="../../Shared/icons/cp.svg" alt="cp 4" width="28" height="28" /><b aria-hidden="true">4</b></span> for an additional <span class="icon" data-icon="command_codes.svg" style="width:1.400em;height:1.400em;"><img src="icons/command_codes.svg" alt="command codes" width="28" height="28" /></span><br />per extra <span class="icon numbered cp" data-icon="cp.svg" data-value="2" style="width:1.312em;height:1.400em;"><img src="../../Shared/icons/cp.svg" alt="cp 2" width="28" height="28" /><b aria-hidden="true">2</b></span> spent</div>
+<div class="rule-line" data-source-line="rules" style="margin:.35em 0;">Gain <span class="icon" data-icon="command_codes.svg" style="width:1.400em;height:1.400em;"><img src="icons/command_codes.svg" alt="command codes" width="28" height="28" /></span>. You may spend up to an<br />additional <span class="icon numbered cp" data-icon="cp.svg" data-value="4" style="width:1.312em;height:1.400em;"><img src="../../Shared/icons/cp.svg" alt="cp 4" width="28" height="28" /><b aria-hidden="true">4</b></span> for an additional <span class="icon" data-icon="command_codes.svg" style="width:1.400em;height:1.400em;"><img src="icons/command_codes.svg" alt="command codes" width="28" height="28" /></span><br />per extra <span class="icon numbered cp" data-icon="cp.svg" data-value="2" style="width:1.312em;height:1.400em;"><img src="../../Shared/icons/cp.svg" alt="cp 2" width="28" height="28" /><b aria-hidden="true">2</b></span> spent</div>
 </div>
 
 ### CAPTAIN'S PREROGATIVE
@@ -398,7 +398,7 @@ SVG reference: [cards/shields_up_iii.svg](cards/shields_up_iii.svg)
   "schema_version": 1,
   "status": "current",
   "source": "rules.md",
-  "content_sha256": "bb62d9da2483c8851e60ad0eb022afcad58a698ae05fdc0ed8735e6f79273e8f",
+  "content_sha256": "d01eec6e31873a97f747b67db1f3aa11843519f65fb829f04845fbb5f70c7248",
   "counting": {
     "scope": "explicit gameplay icon references in rendered rules blocks",
     "excludes": [

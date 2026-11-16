@@ -55,7 +55,14 @@ function showLeaflet(){
  const finish=()=>{overlay.remove();document.removeEventListener('keydown',onKeyDown)};
  const close=button('Close ×',finish,'detail-close');
  const picture=el('div','leaflet-svg');
- panel.append(close,picture);overlay.append(panel);
+ const leafletControls=el('div','controls');
+ leafletControls.append(close);
+ if(state.hero==='Janeway'){
+  let showingBack=false;
+  const flip=button('View back',()=>{showingBack=!showingBack;inlineSvg(root+'Heroes/'+heroFolder(state.hero)+'/'+(showingBack?'leaflet_back.svg':'leaflet.svg'),picture);flip.textContent=showingBack?'View front':'View back'});
+  leafletControls.append(flip);
+ }
+ panel.append(leafletControls,picture);overlay.append(panel);
  inlineSvg(root+'Heroes/'+heroFolder(state.hero)+'/leaflet.svg',picture);
  overlay.onclick=e=>{if(e.target===overlay)finish()};
  const onKeyDown=e=>{if(e.key==='Escape')finish()};

@@ -61,7 +61,7 @@
 
 <div data-rule="Triage">
   <div data-source-line="rules">Roll <span data-icon="roll_die.svg" data-value="3"><b>3</b> <img src="../../Shared/icons/roll_die.svg" alt="dice"/></span>:</div>
-  <div data-source-line="rules">For each <span data-icon="caduceus_die.svg"><img src="icons/caduceus_die.svg" alt="caduceus"/></span> a chosen player heals <span data-icon="healing.svg" data-value="2"><img src="../../Shared/icons/healing.svg" alt="Healing 2"/><b>2</b></span></div>
+  <div data-source-line="rules">For each <span data-icon="caduceus_die.svg"><img src="icons/caduceus_die.svg" alt="caduceus"/></span> you or a chosen teammate heals <span data-icon="healing.svg" data-value="2"><img src="../../Shared/icons/healing.svg" alt="Healing 2"/><b>2</b></span></div>
 </div>
 
 ### Photons Be Free (Mini-Ultimate)
@@ -70,9 +70,14 @@
   <div data-source-line="rules">Deal <span data-icon="undefendable_damage.svg" data-value="8"><img src="../../Shared/icons/undefendable_damage.svg" alt="Undefendable damage 8"/><b>8</b></span>, gain <span data-icon="hypospray.svg"><img src="icons/hypospray.svg" alt="hypospray"/></span>, <span data-icon="cleanse.svg"><img src="icons/cleanse.svg" alt="cleanse"/></span>, and inflict <span data-icon="poison.svg"><img src="icons/poison.svg" alt="poison"/></span>.</div>
 </div>
 
-### Emergency Command Hologram (Ultimate)
+### Medical Override (Ultimate)
 
-Rules text has not been written yet.
+<!-- Ultimate presentation: effects use 49.95 effective SVG units; disclaimer uses 36.5. User-authorized full-width wrapping beneath the activation dice uses left-aligned local baselines 259.72844 and 324.72844, translated upward by 26.5 units for equal visible clearance from the dice and disclaimer (effective frame baselines 233.22844 and 298.22844). Preserve the title, activation geometry, and disclaimer layout. -->
+<div class="rule ultimate-rule" data-rule="Medical Override (ULTIMATE)" data-layout="ultimate" data-source-effective-rules-size="49.95" data-source-effective-disclaimer-size="36.5" style="text-align:left;">
+  <div data-source-line="rules" data-ultimate-role="activation"><span class="dice-group" style="display:inline-flex;gap:0;margin:0"><span data-icon="photon_die.svg"><img src="icons/photon_die.svg" alt="Photon"/></span><span data-icon="photon_die.svg"><img src="icons/photon_die.svg" alt="Photon"/></span><span data-icon="photon_die.svg"><img src="icons/photon_die.svg" alt="Photon"/></span><span data-icon="photon_die.svg"><img src="icons/photon_die.svg" alt="Photon"/></span><span data-icon="photon_die.svg"><img src="icons/photon_die.svg" alt="Photon"/></span></span></div>
+  <div data-source-line="rules" data-ultimate-role="effects" data-ultimate-layout="full_width_wrap_v1" style="text-align:left;white-space:normal;">Heal yourself or a chosen teammate for <span data-icon="healing.svg" data-value="4"><img src="../../Shared/icons/healing.svg" alt="Healing 4"/><b>4</b></span>. Gain <span data-icon="hypospray.svg" data-value="2"><img src="icons/hypospray.svg" alt="Hypospray 2"/><b>2</b></span> and <span data-icon="cleanse.svg" data-value="2"><img src="icons/cleanse.svg" alt="Cleanse 2"/><b>2</b></span>, then deal <span data-icon="undefendable_damage.svg" data-value="10"><img src="../../Shared/icons/undefendable_damage.svg" alt="Undefendable damage 10"/><b>10</b></span> dmg.</div>
+  <div data-source-line="asset-note" data-ultimate-role="disclaimer">Dice may be altered to prevent an Ultimate. Otherwise, no action of any<br />kind may be performed by any opponent until the ability fully completes.</div>
+</div>
 
 ## LEAFLET
 
@@ -80,7 +85,7 @@ Rules text has not been written yet.
   <div data-source-line="header">HYPOSPRAY</div>
   <div data-source-line="header">Positive Status Effect</div>
   <div data-source-line="header">Stack limit: 3</div>
-  <div data-source-line="rules">Spend this token to heal you or a teammate for <span data-icon="healing.svg" data-value="2"><img src="../../Shared/icons/healing.svg" alt="Healing 2"/><b>2</b></span>. When you gain a Hypospray, you may choose a teammate to gain it instead of you.</div>
+  <div data-source-line="rules">Once per turn, you may spend this token to heal you or a teammate for <span data-icon="healing.svg" data-value="2"><img src="../../Shared/icons/healing.svg" alt="Healing 2"/><b>2</b></span>. When you gain a Hypospray, you may choose a teammate to gain it instead of you.</div>
 </div>
 
 <div data-rule="Cleanse" data-leaflet-layout="token_panel_v1">
@@ -104,7 +109,7 @@ Source for Poison: [Dice Throne Wiki](https://dice-throne.fandom.com/wiki/Poison
   "schema_version": 1,
   "status": "current",
   "source": "rules.md",
-  "content_sha256": "8c984c8ed01fe5ee06bf1b4d50b75fdfcdf01b4c00ec0b52a2e4ea4e5d8395c4",
+  "content_sha256": "e9b6f35bdf987196b2e5d0595bb6292218933d0d81ebb3a67b83064a92712bfa",
   "counting": {
     "scope": "explicit gameplay icon references in rendered rules blocks",
     "excludes": [
@@ -124,15 +129,15 @@ Source for Poison: [Dice Throne Wiki](https://dice-throne.fandom.com/wiki/Poison
       "references": 1
     },
     "hero_board": {
-      "entries": 8,
-      "references": 50
+      "entries": 9,
+      "references": 59
     },
     "cards": {
       "entries": 0,
       "references": 0
     }
   },
-  "total_rules_references": 51,
+  "total_rules_references": 60,
   "entries": [
     {
       "section": "hero_board",
@@ -383,6 +388,43 @@ Source for Poison: [Dice Throne Wiki](https://dice-throne.fandom.com/wiki/Poison
       ]
     },
     {
+      "section": "hero_board",
+      "name": "Medical Override (ULTIMATE)",
+      "status": "written",
+      "icons": [
+        {
+          "file": "cleanse.svg",
+          "path": "icons/cleanse.svg",
+          "number": 2,
+          "references": 1
+        },
+        {
+          "file": "healing.svg",
+          "path": "../../Shared/icons/healing.svg",
+          "number": 4,
+          "references": 1
+        },
+        {
+          "file": "hypospray.svg",
+          "path": "icons/hypospray.svg",
+          "number": 2,
+          "references": 1
+        },
+        {
+          "file": "photon_die.svg",
+          "path": "icons/photon_die.svg",
+          "number": null,
+          "references": 5
+        },
+        {
+          "file": "undefendable_damage.svg",
+          "path": "../../Shared/icons/undefendable_damage.svg",
+          "number": 10,
+          "references": 1
+        }
+      ]
+    },
+    {
       "section": "leaflet",
       "name": "Hypospray",
       "status": "written",
@@ -473,6 +515,12 @@ Source for Poison: [Dice Throne Wiki](https://dice-throne.fandom.com/wiki/Poison
         "entry": "Photons Be Free",
         "number": null,
         "references": 1
+      },
+      {
+        "section": "hero_board",
+        "entry": "Medical Override (ULTIMATE)",
+        "number": 2,
+        "references": 1
       }
     ],
     "healing.svg": [
@@ -486,6 +534,12 @@ Source for Poison: [Dice Throne Wiki](https://dice-throne.fandom.com/wiki/Poison
         "section": "hero_board",
         "entry": "Triage",
         "number": 2,
+        "references": 1
+      },
+      {
+        "section": "hero_board",
+        "entry": "Medical Override (ULTIMATE)",
+        "number": 4,
         "references": 1
       },
       {
@@ -518,6 +572,12 @@ Source for Poison: [Dice Throne Wiki](https://dice-throne.fandom.com/wiki/Poison
         "section": "hero_board",
         "entry": "Photons Be Free",
         "number": null,
+        "references": 1
+      },
+      {
+        "section": "hero_board",
+        "entry": "Medical Override (ULTIMATE)",
+        "number": 2,
         "references": 1
       }
     ],
@@ -591,6 +651,12 @@ Source for Poison: [Dice Throne Wiki](https://dice-throne.fandom.com/wiki/Poison
         "entry": "Photonic Cannon",
         "number": null,
         "references": 1
+      },
+      {
+        "section": "hero_board",
+        "entry": "Medical Override (ULTIMATE)",
+        "number": null,
+        "references": 5
       }
     ],
     "poison.svg": [
@@ -627,6 +693,12 @@ Source for Poison: [Dice Throne Wiki](https://dice-throne.fandom.com/wiki/Poison
         "entry": "Photons Be Free",
         "number": 8,
         "references": 1
+      },
+      {
+        "section": "hero_board",
+        "entry": "Medical Override (ULTIMATE)",
+        "number": 10,
+        "references": 1
       }
     ]
   },
@@ -635,7 +707,7 @@ Source for Poison: [Dice Throne Wiki](https://dice-throne.fandom.com/wiki/Poison
       "file": "leaflet.svg",
       "status": "observed",
       "scope": "die_reference_legend",
-      "sha256": "7f3d26b89cbaeb0f1e7154f6f10ea2db03ae0a12f3c782a7672cab4b76f5a880",
+      "sha256": "f65838311f8b3d33c6b6503eed7e0b098c68f4a02ecc9823c08c99ba96c23216",
       "icons": [
         {
           "path": "icons/die_1.svg",

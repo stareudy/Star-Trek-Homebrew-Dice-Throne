@@ -3,9 +3,9 @@ const HEROES=['Janeway','Tuvok','Seven of Nine','The Doctor'];
 const heroCards={
 Janeway:['captains_prerogative','command_training','counterpoint','course_for_home','determination','fire_phasers_ii','fire_phasers_iii','reprimanded','resolve','set_to_kill','shields_up_ii','shields_up_iii','shore_leave_ii','tactical_exercises_ii','theres_coffee_in_that_nebula'],
 Tuvok:['infinite_diversity','calculated_opening','kal_toh','kolinahr_discipline','kolinar_ii','my_mind_to_your_mind','my_thoughts_to_your_thoughts','nerve_pinch_ii','nerve_pinch_iii','return_fire_ii','return_fire_iii','security_protocols','tactical_precision_ii','tactical_recalibration','vulcan_composure'],
-'Seven of Nine':[],'The Doctor':[]};
+'Seven of Nine':[],'The Doctor':['photonic_blast_ii','aria_ii','healer_ii','neuralytic_pathogen_ii','photonic_cannon_ii','dermal_regeneration_ii','photons_be_free_ii','triage_ii','triage_iii']};
 const shared=['better_d','buh_bye','double_up','get_that_outta_here','getting_paid','helping_hand','not_this_time','one_more_time','samesies','six-it','so_wild','tip_it','transference','triple_up','try_try_again','twice_as_wild','vegas_baby','what_status_effects'];
-const upgrades={Janeway:{fire_phasers_ii:'Fire Phasers',fire_phasers_iii:'Fire Phasers',shields_up_ii:'Shields Up',shields_up_iii:'Shields Up',shore_leave_ii:'Shore Leave',tactical_exercises_ii:'Tactical Exercises'},Tuvok:{kolinar_ii:'Kolinar',nerve_pinch_ii:'Nerve Pinch',nerve_pinch_iii:'Nerve Pinch',return_fire_ii:'Return Fire',return_fire_iii:'Return Fire',tactical_precision_ii:'Tactical Precision'},'Seven of Nine':{},'The Doctor':{}};
+const upgrades={Janeway:{fire_phasers_ii:'Fire Phasers',fire_phasers_iii:'Fire Phasers',shields_up_ii:'Shields Up',shields_up_iii:'Shields Up',shore_leave_ii:'Shore Leave',tactical_exercises_ii:'Tactical Exercises'},Tuvok:{kolinar_ii:'Kolinar',nerve_pinch_ii:'Nerve Pinch',nerve_pinch_iii:'Nerve Pinch',return_fire_ii:'Return Fire',return_fire_iii:'Return Fire',tactical_precision_ii:'Tactical Precision'},'Seven of Nine':{},'The Doctor':{photonic_blast_ii:'Photonic Blast',aria_ii:'Aria',healer_ii:'Healer',neuralytic_pathogen_ii:'Neuralytic Pathogen',photonic_cannon_ii:'Photonic Cannon',dermal_regeneration_ii:'Dermal Regeneration',photons_be_free_ii:'Photons Be Free',triage_ii:'Triage',triage_iii:'Triage'}};
 const tokens={Janeway:{Coffee:0,'Command Codes':0,Reprimand:0},Tuvok:{Logic:0,'Mind Meld':0,Targeted:0,Protect:0},'Seven of Nine':{},'The Doctor':{Hypospray:0,Cleanse:0,Poison:0}};
 const root=import.meta.env.BASE_URL+'assets/';
 const heroFolders={'The Doctor':'EMH'};
@@ -99,7 +99,8 @@ function renderBoard(main){
   svg.setAttribute('viewBox',`${l-28} ${t-28} ${r-l+56} ${bottom-t+56}`);
   panels.forEach((g,i)=>{
    const slot=boardSlots[state.hero][i];
-   const upgrade=state.upgrades[title(slot.replaceAll('-','_'))];
+   const abilityName=(state.hero==='The Doctor'?{'ability-1':'Photonic Blast','ability-2':'Aria','ability-3':'Healer','ability-4':'Neuralytic Pathogen','ability-5':'Photonic Cannon','ability-7':'Dermal Regeneration','ability-6':'Photons Be Free','defense':'Triage'}[slot]:null)||title(slot.replaceAll('-','_'));
+   const upgrade=state.upgrades[abilityName];
    g.classList.add('tappable-ability');
    if(upgrade){
     // Keep the original board panel's geometry; show the installed upgrade

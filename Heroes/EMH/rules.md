@@ -115,6 +115,15 @@ Source for Poison: [Dice Throne Wiki](https://dice-throne.fandom.com/wiki/Poison
   <div data-source-line="rules"><span class="dice-group" style="display:inline-flex;gap:0;margin:0"><span data-icon="caduceus_die.svg"><img src="icons/caduceus_die.svg" alt="Caduceus"/></span><span data-icon="caduceus_die.svg"><img src="icons/caduceus_die.svg" alt="Caduceus"/></span><span data-icon="caduceus_die.svg"><img src="icons/caduceus_die.svg" alt="Caduceus"/></span><span data-icon="caduceus_die.svg"><img src="icons/caduceus_die.svg" alt="Caduceus"/></span><span data-icon="caduceus_die.svg"><img src="icons/caduceus_die.svg" alt="Caduceus"/></span></span> Deal <span data-icon="normal_damage.svg" data-value="7"><img src="../../Shared/icons/normal_damage.svg" alt="Normal damage 7"/><b>7</b></span></div>
 </div>
 
+### Photonic Blast III
+
+<div data-rule="Photonic Blast III">
+  <div data-source-line="metadata">CP cost: 2 — Main Phase Action</div>
+  <div data-source-line="rules"><span class="dice-group" style="display:inline-flex;gap:0;margin:0"><span data-icon="caduceus_die.svg"><img src="icons/caduceus_die.svg" alt="Caduceus"/></span><span data-icon="caduceus_die.svg"><img src="icons/caduceus_die.svg" alt="Caduceus"/></span><span data-icon="caduceus_die.svg"><img src="icons/caduceus_die.svg" alt="Caduceus"/></span></span> Deal <span data-icon="normal_damage.svg" data-value="7"><img src="../../Shared/icons/normal_damage.svg" alt="Normal damage 7"/><b>7</b></span></div>
+  <div data-source-line="rules"><span class="dice-group" style="display:inline-flex;gap:0;margin:0"><span data-icon="caduceus_die.svg"><img src="icons/caduceus_die.svg" alt="Caduceus"/></span><span data-icon="caduceus_die.svg"><img src="icons/caduceus_die.svg" alt="Caduceus"/></span><span data-icon="caduceus_die.svg"><img src="icons/caduceus_die.svg" alt="Caduceus"/></span><span data-icon="caduceus_die.svg"><img src="icons/caduceus_die.svg" alt="Caduceus"/></span></span> Deal <span data-icon="normal_damage.svg" data-value="8"><img src="../../Shared/icons/normal_damage.svg" alt="Normal damage 8"/><b>8</b></span></div>
+  <div data-source-line="rules"><span class="dice-group" style="display:inline-flex;gap:0;margin:0"><span data-icon="caduceus_die.svg"><img src="icons/caduceus_die.svg" alt="Caduceus"/></span><span data-icon="caduceus_die.svg"><img src="icons/caduceus_die.svg" alt="Caduceus"/></span><span data-icon="caduceus_die.svg"><img src="icons/caduceus_die.svg" alt="Caduceus"/></span><span data-icon="caduceus_die.svg"><img src="icons/caduceus_die.svg" alt="Caduceus"/></span><span data-icon="caduceus_die.svg"><img src="icons/caduceus_die.svg" alt="Caduceus"/></span></span> Deal <span data-icon="normal_damage.svg" data-value="9"><img src="../../Shared/icons/normal_damage.svg" alt="Normal damage 9"/><b>9</b></span></div>
+</div>
+
 ### Aria II
 
 <div data-rule="Aria II">
@@ -198,7 +207,7 @@ Source for Poison: [Dice Throne Wiki](https://dice-throne.fandom.com/wiki/Poison
   "schema_version": 1,
   "status": "current",
   "source": "rules.md",
-  "content_sha256": "4dc47cf331b84d43e126342f60b941b3ceed342849179d50627fc089ac9d05e8",
+  "content_sha256": "1e5154abcc17952f886d39e7ae2338426e8f398cbd68fe24174394e1da6d577b",
   "counting": {
     "scope": "explicit gameplay icon references in rendered rules blocks",
     "excludes": [
@@ -222,11 +231,11 @@ Source for Poison: [Dice Throne Wiki](https://dice-throne.fandom.com/wiki/Poison
       "references": 59
     },
     "cards": {
-      "entries": 10,
-      "references": 67
+      "entries": 11,
+      "references": 82
     }
   },
-  "total_rules_references": 127,
+  "total_rules_references": 142,
   "entries": [
     {
       "section": "hero_board",
@@ -571,6 +580,37 @@ Source for Poison: [Dice Throne Wiki](https://dice-throne.fandom.com/wiki/Poison
     },
     {
       "section": "cards",
+      "name": "Photonic Blast III",
+      "status": "written",
+      "icons": [
+        {
+          "file": "caduceus_die.svg",
+          "path": "icons/caduceus_die.svg",
+          "number": null,
+          "references": 12
+        },
+        {
+          "file": "normal_damage.svg",
+          "path": "../../Shared/icons/normal_damage.svg",
+          "number": 7,
+          "references": 1
+        },
+        {
+          "file": "normal_damage.svg",
+          "path": "../../Shared/icons/normal_damage.svg",
+          "number": 8,
+          "references": 1
+        },
+        {
+          "file": "normal_damage.svg",
+          "path": "../../Shared/icons/normal_damage.svg",
+          "number": 9,
+          "references": 1
+        }
+      ]
+    },
+    {
+      "section": "cards",
       "name": "Aria II",
       "status": "written",
       "icons": [
@@ -907,6 +947,12 @@ Source for Poison: [Dice Throne Wiki](https://dice-throne.fandom.com/wiki/Poison
       },
       {
         "section": "cards",
+        "entry": "Photonic Blast III",
+        "number": null,
+        "references": 12
+      },
+      {
+        "section": "cards",
         "entry": "Neuralytic Pathogen II",
         "number": null,
         "references": 2
@@ -1227,6 +1273,24 @@ Source for Poison: [Dice Throne Wiki](https://dice-throne.fandom.com/wiki/Poison
         "section": "cards",
         "entry": "Photonic Blast II",
         "number": 7,
+        "references": 1
+      },
+      {
+        "section": "cards",
+        "entry": "Photonic Blast III",
+        "number": 7,
+        "references": 1
+      },
+      {
+        "section": "cards",
+        "entry": "Photonic Blast III",
+        "number": 8,
+        "references": 1
+      },
+      {
+        "section": "cards",
+        "entry": "Photonic Blast III",
+        "number": 9,
         "references": 1
       },
       {

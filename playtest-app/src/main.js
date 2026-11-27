@@ -1,12 +1,17 @@
 import './style.css';
-const HEROES=['Janeway','Tuvok','Seven of Nine','The Doctor'];
+const HEROES=['Janeway','Tuvok','Seven of Nine','The Doctor','Barbarian'];
+const barbarianAbilities=["smack", "sturdy_blow", "mighty_blow", "crit_bash", "fortitude", "overpower", "reckless", "thick_skin", "rage"];
+const barbarianDeck=["concuss", "feelin_good", "mighty_blow_ii", "overpower_ii", "reckless_ii", "smack_ii", "smack_iii", "sturdy_blow_ii", "sturdy_blow_iii", "thick_skin_ii", "crit_bash_ii", "fortitude_ii", "get_some", "head_bash", "transference", "triple_up", "try_try_again", "twice_as_wild", "vegas_baby", "what_status_effects", "better_d", "buh_bye", "double_up", "get_that_outta_here", "getting_paid", "helping_hand", "samesies", "six-it", "so_wild", "tip_it", "not_this_time", "one_more_time"];
 const heroCards={
 Janeway:['captains_prerogative','command_training','counterpoint','course_for_home','determination','fire_phasers_ii','fire_phasers_iii','reprimanded','resolve','set_to_kill','shields_up_ii','shields_up_iii','shore_leave_ii','tactical_exercises_ii','theres_coffee_in_that_nebula'],
 Tuvok:['infinite_diversity','calculated_opening','kal_toh','kolinahr_discipline','kolinar_ii','my_mind_to_your_mind','my_thoughts_to_your_thoughts','nerve_pinch_ii','nerve_pinch_iii','return_fire_ii','return_fire_iii','security_protocols','tactical_precision_ii','tactical_recalibration','vulcan_composure'],
-'Seven of Nine':[],'The Doctor':['photonic_blast_ii','aria_ii','healer_ii','neuralytic_pathogen_ii','photonic_cannon_ii','dermal_regeneration_ii','photons_be_free_ii','triage_ii','triage_iii']};
+'Seven of Nine':[],'The Doctor':['photonic_blast_ii','photonic_blast_iii','aria_ii','healer_ii','neuralytic_pathogen_ii','photonic_cannon_ii','dermal_regeneration_ii','photons_be_free_ii','triage_ii','triage_iii']};
+heroCards.Barbarian=barbarianDeck;
 const shared=['better_d','buh_bye','double_up','get_that_outta_here','getting_paid','helping_hand','not_this_time','one_more_time','samesies','six-it','so_wild','tip_it','transference','triple_up','try_try_again','twice_as_wild','vegas_baby','what_status_effects'];
-const upgrades={Janeway:{fire_phasers_ii:'Fire Phasers',fire_phasers_iii:'Fire Phasers',shields_up_ii:'Shields Up',shields_up_iii:'Shields Up',shore_leave_ii:'Shore Leave',tactical_exercises_ii:'Tactical Exercises'},Tuvok:{kolinar_ii:'Kolinar',nerve_pinch_ii:'Nerve Pinch',nerve_pinch_iii:'Nerve Pinch',return_fire_ii:'Return Fire',return_fire_iii:'Return Fire',tactical_precision_ii:'Tactical Precision'},'Seven of Nine':{},'The Doctor':{photonic_blast_ii:'Photonic Blast',aria_ii:'Aria',healer_ii:'Healer',neuralytic_pathogen_ii:'Neuralytic Pathogen',photonic_cannon_ii:'Photonic Cannon',dermal_regeneration_ii:'Dermal Regeneration',photons_be_free_ii:'Photons Be Free',triage_ii:'Triage',triage_iii:'Triage'}};
+const upgrades={Janeway:{fire_phasers_ii:'Fire Phasers',fire_phasers_iii:'Fire Phasers',shields_up_ii:'Shields Up',shields_up_iii:'Shields Up',shore_leave_ii:'Shore Leave',tactical_exercises_ii:'Tactical Exercises'},Tuvok:{kolinar_ii:'Kolinar',nerve_pinch_ii:'Nerve Pinch',nerve_pinch_iii:'Nerve Pinch',return_fire_ii:'Return Fire',return_fire_iii:'Return Fire',tactical_precision_ii:'Tactical Precision'},'Seven of Nine':{},'The Doctor':{photonic_blast_ii:'Photonic Blast',photonic_blast_iii:'Photonic Blast',aria_ii:'Aria',healer_ii:'Healer',neuralytic_pathogen_ii:'Neuralytic Pathogen',photonic_cannon_ii:'Photonic Cannon',dermal_regeneration_ii:'Dermal Regeneration',photons_be_free_ii:'Photons Be Free',triage_ii:'Triage',triage_iii:'Triage'}};
 const tokens={Janeway:{Coffee:0,'Command Codes':0,Reprimand:0},Tuvok:{Logic:0,'Mind Meld':0,Targeted:0,Protect:0},'Seven of Nine':{},'The Doctor':{Hypospray:0,Cleanse:0,Poison:0}};
+upgrades.Barbarian={smack_ii:'Smack',smack_iii:'Smack',sturdy_blow_ii:'Sturdy Blow',sturdy_blow_iii:'Sturdy Blow',mighty_blow_ii:'Mighty Blow',crit_bash_ii:'Crit Bash',fortitude_ii:'Fortitude',overpower_ii:'Overpower',reckless_ii:'Reckless',thick_skin_ii:'Thick Skin'};
+tokens.Barbarian={Concussion:0,Stun:0};
 const root=import.meta.env.BASE_URL+'assets/';
 const heroFolders={'The Doctor':'EMH'};
 const heroFolder=hero=>heroFolders[hero]||hero;
@@ -34,10 +39,10 @@ async function inlineSvg(url,container,modify){try{const response=await fetch(ur
  });
 });scopeSvgDefinitions(svg);svg.removeAttribute('width');svg.removeAttribute('height');container.replaceChildren(document.importNode(svg,true));await document.fonts.ready;if(modify)modify(container.firstChild)}catch(err){container.textContent='Unable to load art: '+err.message;console.error(err)}}const $=s=>document.querySelector(s);
 function title(s){return s.replaceAll('_',' ').replace(/\b\w/g,c=>c.toUpperCase())}
-function img(card){return root+(card.hero==='Shared'?'Shared':'Heroes/'+heroFolder(card.hero))+'/cards/'+card.id+'.svg'}
+function img(card){if(card.ability)return root+'Heroes/Barbarian/abilities/'+card.id+'.svg';return root+(card.hero==='Shared'?'Shared':'Heroes/'+heroFolder(card.hero))+'/cards/'+card.id+'.svg'}
 function face(hero,n){return root+'Heroes/'+heroFolder(hero)+'/icons/die_'+n+'.svg'}
 function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-function newGame(hero){return {hero,dice:[1,2,3,4,5].map(()=>({value:1,locked:false})),deck:shuffle([...shared.map(id=>({id,hero:'Shared'})),...heroCards[hero].map(id=>({id,hero}))]),hand:[],discard:[],upgrades:{},health:50,cp:2,tokens:{...tokens[hero]},peek:0,view:'board'}}
+function newGame(hero){return {hero,dice:[1,2,3,4,5].map(()=>({value:1,locked:false})),deck:shuffle([...(hero==='Barbarian'?[]:shared.map(id=>({id,hero:'Shared'}))),...heroCards[hero].map(id=>({id,hero}))]),hand:[],discard:[],upgrades:{},health:50,cp:2,tokens:{...tokens[hero]},peek:0,view:'board'}}
 let state;try{state=JSON.parse(localStorage.getItem('voyager-playtest-v1'))}catch{}if(!state||!HEROES.includes(state.hero))state=newGame('Janeway');
 function save(){localStorage.setItem('voyager-playtest-v1',JSON.stringify(state))}
 function action(fn){fn();save();render()}
@@ -68,10 +73,10 @@ function showLeaflet(){
  const onKeyDown=e=>{if(e.key==='Escape')finish()};
  document.addEventListener('keydown',onKeyDown);document.body.append(overlay);close.focus();
 }
-function renderInspection(){const app=$('#app');app.replaceChildren();const header=el('header','inspection-header');header.append(el('h1','','Deck inspection — '+state.hero),button('Back to play',render,'primary'));app.append(header);const ids=heroCards[state.hero];app.append(el('p','hint',ids.length?`Hero-specific card reference only (${ids.length} cards). Shared standard cards are excluded. Inspection does not change the game. Tap a card to enlarge it.`:'No hero-specific cards have been added yet. Shared standard cards are excluded.'));const grid=el('div','inspection-grid');const all=ids.map(id=>({id,hero:state.hero}));all.forEach(card=>{const tile=button('',()=>showCardDetail(card),'inspection-tile');tile.append(cardNode(card));grid.append(tile)});app.append(grid)}
+function renderInspection(){const app=$('#app');app.replaceChildren();const header=el('header','inspection-header');header.append(el('h1','','Deck inspection — '+state.hero),button('Back to play',render,'primary'));app.append(header);const ids=heroCards[state.hero];app.append(el('p','hint',state.hero==='Barbarian'?'The complete 32-card deck from the supplied print-and-play. Ability reference cards are shown separately in play. Tap a card to enlarge it.':ids.length?`Hero-specific card reference only (${ids.length} cards). Shared standard cards are excluded. Inspection does not change the game. Tap a card to enlarge it.`:'No hero-specific cards have been added yet. Shared standard cards are excluded.'));const grid=el('div','inspection-grid');const all=ids.map(id=>({id,hero:state.hero}));all.forEach(card=>{const tile=button('',()=>showCardDetail(card),'inspection-tile');tile.append(cardNode(card));grid.append(tile)});app.append(grid)}
 function showCardDetail(card){const overlay=el('div','card-overlay');overlay.setAttribute('role','dialog');overlay.setAttribute('aria-modal','true');overlay.setAttribute('aria-label',title(card.id));const panel=el('div','card-detail');panel.append(button('Close ×',()=>overlay.remove(),'detail-close'));const pic=el('div','detail-svg');inlineSvg(img(card),pic);panel.append(pic,el('h3','',title(card.id)));overlay.append(panel);overlay.onclick=e=>{if(e.target===overlay)overlay.remove()};document.body.append(overlay)}
 function renderDice(main){main.append(el('h2','','Dice tray'));const tray=el('div','dice-tray');state.dice.forEach((d,i)=>{const item=el('div','die '+(d.locked?'locked':''));const pic=el('div','die-face');inlineSvg(face(state.hero,d.value),pic);pic.onclick=()=>{const n=prompt('Set die '+(i+1)+' to a number (1–6)',d.value);if(n!==null&&Number.isInteger(+n)&&+n>=1&&+n<=6)action(()=>state.dice[i].value=+n)};item.append(pic,el('span','',String(d.value)),button(d.locked?'Unlock':'Keep',()=>action(()=>state.dice[i].locked=!d.locked)));tray.append(item)});main.append(tray);const controls=el('div','controls');controls.append(button('Roll unlocked dice',()=>action(()=>state.dice.forEach(d=>{if(!d.locked)d.value=1+Math.floor(Math.random()*6)}))),button('Unlock all',()=>action(()=>state.dice.forEach(d=>d.locked=false))));main.append(controls,el('p','hint','Tap any die face to set its number manually. The corresponding hero-specific icon changes with it.'))}
-function renderResources(main){const area=el('section','resources');for(const [label,key] of [['Health','health'],['Combat points','cp']]){const item=el('div','resource');item.append(el('h3','',label));const art=el('div','dial-art');inlineSvg(root+'Heroes/'+heroFolder(state.hero)+'/'+(key==='health'?'health_dial.svg':'cp_dial.svg'),art);const number=el('span','dial-value',String(state[key]));item.append(art);item.append(number);const controls=el('div','controls dial-controls');controls.append(button('−',()=>action(()=>state[key]=Math.max(0,state[key]-1))),button('+',()=>action(()=>state[key]++)));item.append(controls);area.append(item)}main.append(area)}
+function renderResources(main){if(state.hero==='Barbarian'){renderTokens(main);return;}const area=el('section','resources');for(const [label,key] of [['Health','health'],['Combat points','cp']]){const item=el('div','resource');item.append(el('h3','',label));const art=el('div','dial-art');inlineSvg(root+'Heroes/'+heroFolder(state.hero)+'/'+(key==='health'?'health_dial.svg':'cp_dial.svg'),art);const number=el('span','dial-value',String(state[key]));item.append(art);item.append(number);const controls=el('div','controls dial-controls');controls.append(button('−',()=>action(()=>state[key]=Math.max(0,state[key]-1))),button('+',()=>action(()=>state[key]++)));item.append(controls);area.append(item)}main.append(area)}
 function showAbilityZoom(svg,id){
  const original=svg.querySelector('#panel-'+id);if(!original)return;
  const b=original.getBBox(),m=svg.getCTM().inverse().multiply(original.getCTM());
@@ -86,7 +91,22 @@ function showAbilityZoom(svg,id){
  viewport.append(copy);panel.append(viewport,el('h3','',title(id.replaceAll('-','_'))));
  overlay.append(panel);overlay.onclick=e=>{if(e.target===overlay)overlay.remove()};document.body.append(overlay);
 }
+function renderBarbarianAbilities(main){
+ main.append(el('h2','','Barbarian ability cards'));
+ const grid=el('div','inspection-grid');
+ for(const id of barbarianAbilities){
+  const name=title(id),upgrade=state.upgrades[name];
+  const card={id:upgrade?.id||id,hero:'Barbarian'};
+  const tile=button('',()=>showCardDetail({...card,ability:!upgrade}),'inspection-tile');
+  const pic=el('div','svg-art');
+  inlineSvg(root+'Heroes/Barbarian/'+(upgrade?'cards/':'abilities/')+card.id+'.svg',pic);
+  tile.append(pic,el('small','',name));grid.append(tile);
+ }
+ main.append(grid,el('p','hint','Tap an ability card to enlarge it. Installed upgrades replace the matching reference card.'));
+}
 function renderBoard(main){
+ if(state.hero==='Barbarian'){renderBarbarianAbilities(main);return;}
+
  main.append(el('h2','',state.hero+' ability panels'));
  const board=el('div','compact-board');main.append(board);
  inlineSvg(root+'Heroes/'+heroFolder(state.hero)+'/hero_board.svg',board,svg=>{

@@ -1,1 +1,171 @@
-<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="2.25in" height="3.5in" viewBox="0 0 675 1050" xml:lang="es"><ns0:title>¡Me siento bien!</ns0:title><ns0:style>@font-face{font-family:BarbarianTitle;src:url("../fonts/phosphate.ttc")}@font-face{font-family:BarbarianRules;src:url("../fonts/rules_bold.ttf");font-weight:700}@font-face{font-family:BarbarianRules;src:url("../fonts/rules_bold_italic.ttf");font-weight:700;font-style:italic}text{fill:white;font-family:BarbarianRules,"Arial Narrow",sans-serif;font-weight:700}.title{font-family:BarbarianTitle,Phosphate,Impact,sans-serif}.italic{font-style:italic}</ns0:style><ns0:defs><ns0:linearGradient id="blue" x2=".3" y2="1"><ns0:stop stop-color="#294577" /><ns0:stop offset=".4" stop-color="#426dae" /><ns0:stop offset="1" stop-color="#304f85" /></ns0:linearGradient><ns0:linearGradient id="orange" x2="0" y2="1"><ns0:stop stop-color="#f45a1e" /><ns0:stop offset=".4" stop-color="#fc812f" /><ns0:stop offset="1" stop-color="#f35d20" /></ns0:linearGradient><ns0:linearGradient id="red" x2=".2" y2="1"><ns0:stop stop-color="#c71425" /><ns0:stop offset="1" stop-color="#f20b21" /></ns0:linearGradient><ns0:linearGradient id="green" x2=".2" y2="1"><ns0:stop stop-color="#28a542" /><ns0:stop offset="1" stop-color="#48b935" /></ns0:linearGradient><ns0:linearGradient id="maroon" x2=".4" y2="1"><ns0:stop stop-color="#261417" /><ns0:stop offset=".5" stop-color="#6c1816" /><ns0:stop offset="1" stop-color="#2a1116" /></ns0:linearGradient><ns0:linearGradient id="gold" x2="0" y2="1"><ns0:stop stop-color="#ffca37" /><ns0:stop offset="1" stop-color="#ef8b14" /></ns0:linearGradient><ns0:clipPath id="card-clip"><ns0:rect x="28" y="28" width="619" height="994" rx="17" /></ns0:clipPath><ns0:symbol id="sword" viewBox="0 0 100 100"><ns0:path fill="currentColor" d="M17 83 30 96 44 78 58 89 68 77 55 65 94 22 94 5 77 5 37 49 24 37 12 49 25 62 8 75Z" /></ns0:symbol><ns0:symbol id="heart" viewBox="0 0 100 100"><ns0:path fill="currentColor" d="M50 92C42 80 6 52 6 30C6-1 39-3 50 18C64-3 96-1 96 30C96 52 58 84 50 92Z" /></ns0:symbol><ns0:symbol id="pow" viewBox="0 0 100 100"><ns0:path fill="currentColor" d="m50 0 12 28 29-15-15 29 24 8-28 14 16 29-29-15-9 22-13-28-28 17 15-30L0 50l28-12L12 10l27 16Z" /></ns0:symbol><ns0:symbol id="die" viewBox="0 0 100 100"><ns0:path d="M50 4 94 26v48L50 96 6 74V26Z M6 26l44 24 44-24M50 50v46" fill="none" stroke="currentColor" stroke-width="7" /><ns0:g fill="currentColor"><ns0:circle cx="50" cy="26" r="5" /><ns0:circle cx="28" cy="54" r="5" /><ns0:circle cx="28" cy="71" r="5" /><ns0:circle cx="72" cy="54" r="5" /><ns0:circle cx="72" cy="71" r="5" /></ns0:g></ns0:symbol></ns0:defs><ns0:g clip-path="url(#card-clip)"><ns0:rect width="675" height="1050" fill="url(#red)" /><ns0:path d="m20 890 165-160 145 150 310-300 120 125-430 390Z" fill="#c01726" /><ns0:path d="m190 740 140 145 310-300" fill="none" stroke="#ef3340" stroke-width="10" /><ns0:rect x="28" y="250" width="619" height="59" fill="#ffffff" opacity=".12" /></ns0:g><ns0:path d="M28 28h127v104q0 22-22 22H28Z" fill="white" /><ns0:use href="#pow" x="49" y="51" width="76" height="76" style="color:#f1122d" /><ns0:text x="174" y="91" font-size="48" text-anchor="start" class="" data-translation-source="0">0</ns0:text><ns0:text x="199" y="91" font-size="32" text-anchor="start" class="" data-translation-source="CP">PC</ns0:text><ns0:circle cx="588" cy="82" r="37" fill="none" stroke="white" stroke-width="3" /><ns0:path d="M574 37h28M588 45v8M552 81h10M614 81h10" stroke="white" stroke-width="5" /><ns0:text x="588" y="105" font-size="60" text-anchor="middle" class="title" data-translation-source="!">!</ns0:text><ns0:text x="625" y="1007" font-size="32" text-anchor="end" class="title" data-translation-source="BARBARIAN">BÁRBARO</ns0:text><ns0:text x="337.5" y="266" font-size="72" text-anchor="middle" class="title" data-translation-source="FEELIN’ GOOD!">¡ME SIENTO BIEN!</ns0:text><ns0:text x="337.5" y="321" font-size="40" text-anchor="middle" class="title" style="fill:#89191c" data-translation-source="INSTANT ACTION">ACCIÓN INSTANTÁNEA</ns0:text><ns0:text x="275.0" y="411" font-size="46" text-anchor="middle" class="" data-translation-source="Roll 3">Lanza 3</ns0:text><ns0:use href="#die" x="362" y="371" width="42" height="42" style="color:white" /><ns0:text x="411" y="411" font-size="46" text-anchor="middle" class="" data-translation-source=":">:</ns0:text><ns0:text x="286" y="526" font-size="46" text-anchor="middle" class="" data-translation-source="Heal 1 + 2x">Cura 1 + 2x</ns0:text><ns0:use href="#heart" x="418" y="483" width="46" height="46" style="color:white" /><ns0:text x="458" y="526" font-size="46" text-anchor="middle" class="" data-translation-source=".">.</ns0:text></ns0:svg>
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2.25in" height="3.5in" viewBox="0 0 675 1050" xml:lang="es">
+  <title>¡Me siento bien!</title>
+  <desc>Traducción española basada en el escaneo original. Texto y valores de iconos editables. Ilustración original enlazada.</desc>
+  <style>@font-face{font-family:Gardablack;src:url("../../../Shared/fonts/Gardablack/Gardablack.ttf");font-weight:400}@font-face{font-family:BarbarianRules;src:url("../fonts/rules_bold.ttf");font-weight:700}@font-face{font-family:BarbarianRules;src:url("../fonts/rules_bold_italic.ttf");font-weight:700;font-style:italic}</style>
+  <defs>
+    <filter id="rules-halo" x="-35%" y="-60%" width="170%" height="220%" color-interpolation-filters="sRGB">
+      <feMorphology in="SourceAlpha" operator="dilate" radius="1.5" result="spread" />
+      <feGaussianBlur in="spread" stdDeviation="2.8" result="blur" />
+      <feFlood flood-color="#000" flood-opacity=".8" />
+      <feComposite in2="blur" operator="in" result="shadow" />
+      <feMerge>
+        <feMergeNode in="shadow" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <symbol id="die-heart" viewBox="0 0 100 100">
+      <rect x="3" y="3" width="94" height="94" rx="15" fill="#5d1119" stroke="#7c3036" stroke-width="3" />
+      <path d="M50 79C40 68 17 49 17 32C17 12 40 12 50 27C60 12 83 12 83 32C83 49 60 68 50 79Z" fill="#d98a9a" />
+    </symbol>
+    <symbol id="die-sword" viewBox="0 0 100 100">
+      <rect x="2" y="2" width="96" height="96" rx="15" fill="#5d1119" stroke="#000" stroke-width="2" />
+      <rect x="3" y="3" width="94" height="94" rx="14" fill="none" stroke="#7c3036" stroke-width="2" />
+      <path d="M17 83 30 96 44 78 58 89 68 77 55 65 94 22 94 5 77 5 37 49 24 37 12 49 25 62 8 75Z" transform="translate(7 5) scale(.84)" fill="#fff" />
+    </symbol>
+    <symbol id="die-star" viewBox="0 0 100 100">
+      <rect x="2" y="2" width="96" height="96" rx="15" fill="#5d1119" stroke="#000" stroke-width="2" />
+      <rect x="3" y="3" width="94" height="94" rx="14" fill="none" stroke="#7c3036" stroke-width="2" />
+      <polygon points="50.00,7.00 59.57,26.90 80.41,19.59 73.10,40.43 93.00,50.00 73.10,59.57 80.41,80.41 59.57,73.10 50.00,93.00 40.43,73.10 19.59,80.41 26.90,59.57 7.00,50.00 26.90,40.43 19.59,19.59 40.43,26.90" fill="#f3c521" />
+    </symbol>
+  </defs>
+  <g id="artwork">
+    <image href="../art/feelin_good.png" width="675" height="1050" x="0" y="0" />
+  </g>
+  <g id="pc-tag" aria-label="Etiqueta de PC" transform="translate(29 180) scale(0.9)" data-scan-cost="0" data-border-color="#cc5252">
+    <defs>
+      <linearGradient id="cp-badge-fill" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#FFFFFF" />
+        <stop offset="1" stop-color="#D9D9D9" />
+      </linearGradient>
+      <linearGradient id="cp-red-fill" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#e75d5d" />
+        <stop offset="0.12" stop-color="#cc5252" />
+        <stop offset="0.78" stop-color="#873636" />
+        <stop offset="1" stop-color="#d65656" />
+      </linearGradient>
+      <linearGradient id="cp-red-edge" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#f56262" stop-opacity="0.9" />
+        <stop offset="0.14" stop-color="#a34242" stop-opacity="0.72" />
+        <stop offset="0.6" stop-color="#522121" stop-opacity="0.2" />
+        <stop offset="1" stop-color="#e05a5a" stop-opacity="0.75" />
+      </linearGradient>
+      <linearGradient id="cp-label-fill" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#292929" />
+        <stop offset="0.12" stop-color="#121212" />
+        <stop offset="0.78" stop-color="#070707" />
+        <stop offset="1" stop-color="#202020" />
+      </linearGradient>
+      <linearGradient id="cp-label-edge" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#777777" stop-opacity="0.9" />
+        <stop offset="0.14" stop-color="#3A3A3A" stop-opacity="0.72" />
+        <stop offset="0.6" stop-color="#101010" stop-opacity="0.2" />
+        <stop offset="1" stop-color="#454545" stop-opacity="0.75" />
+      </linearGradient>
+      <filter id="cp-panel-shadow" x="-12" y="-8" width="84" height="436.5" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+        <feGaussianBlur in="SourceAlpha" stdDeviation="1.6" result="blur" />
+        <feOffset dy="1.2" result="offset" />
+        <feFlood flood-color="#000000" flood-opacity="0.74" result="shade" />
+        <feComposite in="shade" in2="offset" operator="in" result="shadow" />
+        <feMerge>
+          <feMergeNode in="shadow" />
+          <feMergeNode in="SourceGraphic" />
+        </feMerge>
+      </filter>
+      <filter id="cp-badge-shadow" x="0" y="5" width="60" height="115" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+        <feGaussianBlur in="SourceAlpha" stdDeviation="1.2" result="blur" />
+        <feOffset dy="1" result="offset" />
+        <feFlood flood-color="#460008" flood-opacity="0.68" result="shade" />
+        <feComposite in="shade" in2="offset" operator="in" result="shadow" />
+        <feMerge>
+          <feMergeNode in="shadow" />
+          <feMergeNode in="SourceGraphic" />
+        </feMerge>
+      </filter>
+    </defs>
+    <g id="cp-tag-red-panel" filter="url(#cp-panel-shadow)">
+      <path d="M0.5 0.5 H51.5 C55.4 0.5 58.5 3.6 58.5 7.5 V174.5 C58.5 178.4 55.4 181.5 51.5 181.5 H0.5 Z" fill="url(#cp-red-fill)" stroke="url(#cp-red-edge)" stroke-width="1.2" />
+      <path id="cp-badge-face" d="M13 11 H46 C50.418 11 54 14.582 54 19 V105 C54 109.418 50.418 113 46 113 H13 C8.582 113 5 109.418 5 105 V19 C5 14.582 8.582 11 13 11 Z" fill="url(#cp-badge-fill)" stroke="#B8B8B8" stroke-width="1.5" filter="url(#cp-badge-shadow)" />
+      <path id="cp-red-left-sheen" d="M2 13 V170" fill="none" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="1.2" stroke-linecap="round" />
+      <path id="cp-star" d="M29.5 24 L35 38 L52 38 L38 48 L43.5 64 L29.5 55 L15.5 64 L21 48 L7 38 L24 38 Z" fill="#cc5252" />
+      <path id="instant-action-exclamation" transform="translate(-1 0)" d="M20.5 124 H38.5 L34.5 158 H24.5 Z M21 162 H38 V174 H21 Z" fill="#FFFFFF" />
+      <text id="pc-cost" x="17" y="94" text-anchor="middle" font-family="Arial" font-size="33" font-weight="700" fill="#080808" data-source-cost="0">0</text>
+      <text id="pc-units" x="27" y="94" font-family="Arial" font-size="17.4" font-weight="700" fill="#080808">PC</text>
+    </g>
+    <g id="instant-action-label" filter="url(#cp-panel-shadow)">
+      <path d="M0.5 182.5 H42.5 V404.0 Q42.5 411.5 35 411.5 H0.5 Z" fill="url(#cp-label-fill)" stroke="url(#cp-label-edge)" stroke-width="1.2" stroke-linejoin="round" />
+      <g id="instant-action-label-outline" data-text="ACCIÓN INSTANTÁNEA" data-font="Arial Narrow Bold" transform="rotate(-90 21.5 297.0)" fill="#FFFFFF">
+        <text x="21.500" y="304.040" font-family="BarbarianRules" font-size="22.000" font-weight="700" font-style="normal" text-anchor="middle" fill="white">ACCIÓN INSTANTÁNEA</text>
+      </g>
+    </g>
+    <path id="cp-tag-outer-outline" d="M0 0.5 H51.5 C55.4 0.5 58.5 3.6 58.5 7.5 V174.5 C58.5 178.4 55.4 181.5 51.5 181.5 H43 V404.0 Q43 411.5 35.5 411.5 H0 Z" fill="none" stroke="#3A3A3A" stroke-width="1.2" stroke-linejoin="round" pointer-events="none" />
+  </g>
+  <g id="editable-spanish-text">
+    <text x="337.500" y="113.000" font-family="Gardablack" font-size="50.000" font-weight="400" font-style="normal" text-anchor="middle" fill="white">¡ME SIENTO BIEN!</text>
+    <g class="rules-block" data-layout-box="75,726.5,525,37.5" data-font-size="37.5" filter="url(#rules-halo)">
+      <text x="253.947" y="756.500" font-family="BarbarianRules" font-size="37.500" font-weight="700" font-style="normal" text-anchor="start" fill="white">Lanza</text>
+      <text x="349.656" y="756.500" font-family="BarbarianRules" font-size="37.500" font-weight="700" font-style="normal" text-anchor="start" fill="white">3</text>
+      <svg width="35.507590132827325" height="37.5" viewBox="0 0 998 1054" role="img" aria-labelledby="title description" x="375.30955942577384" y="726.5" aria-label="die">
+        <g id="die-9-centered-artwork" transform="translate(19.96 21.08) scale(0.96)">
+          <g id="die-9-die" stroke="none" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+            <g id="die-9-die-faces-and-edges" clip-path="url(#die-9-rounded-cube-clip)">
+              <path id="die-9-top-face" fill="#FFFFFF" stroke="none" d="M519 92 L895.721 309.5 L519 527 L142.279 309.5 Z" />
+              <path id="die-9-left-face" fill="#FFFFFF" stroke="none" d="M142.279 309.5 L519 527 L519 962 L142.279 744.5 Z" />
+              <path id="die-9-right-face" fill="#FFFFFF" stroke="none" d="M519 527 L895.721 309.5 L895.721 744.5 L519 962 Z" />
+              <path id="die-9-inner-edge-left" d="M142.279 309.5 L519 527" fill="none" stroke="#000000" stroke-width="22" stroke-linejoin="miter" stroke-linecap="butt" stroke-miterlimit="4" />
+              <path id="die-9-inner-edge-right" d="M519 527 L895.721 309.5" fill="none" stroke="#000000" stroke-width="22" stroke-linejoin="miter" stroke-linecap="butt" stroke-miterlimit="4" />
+              <path id="die-9-inner-edge-front" d="M519 527 L519 962" fill="none" stroke="#000000" stroke-width="22" stroke-linejoin="miter" stroke-linecap="butt" stroke-miterlimit="4" />
+            </g>
+          </g>
+          <path id="die-9-die-silhouette" d="M496.483 105.000 Q519.000 92.000 541.517 105.000 L873.204 296.500 Q895.721 309.500 895.721 335.500 L895.721 718.500 Q895.721 744.500 873.204 757.500 L541.517 949.000 Q519.000 962.000 496.483 949.000 L164.796 757.500 Q142.279 744.500 142.279 718.500 L142.279 335.500 Q142.279 309.500 164.796 296.500 Z" fill="none" stroke="#000000" stroke-width="22" stroke-linejoin="round" stroke-linecap="round" />
+          <g id="die-9-pips" fill="#000000">
+            <g id="die-9-top-six-pips" transform="matrix(376.721 217.5 -376.721 217.5 519 92)">
+              <circle id="die-9-top-six-pips-pip-1" cx="0.25" cy="0.3" r="0.085" fill="#000000" />
+              <circle id="die-9-top-six-pips-pip-2" cx="0.5" cy="0.3" r="0.085" fill="#000000" />
+              <circle id="die-9-top-six-pips-pip-3" cx="0.75" cy="0.3" r="0.085" fill="#000000" />
+              <circle id="die-9-top-six-pips-pip-4" cx="0.25" cy="0.7" r="0.085" fill="#000000" />
+              <circle id="die-9-top-six-pips-pip-5" cx="0.5" cy="0.7" r="0.085" fill="#000000" />
+              <circle id="die-9-top-six-pips-pip-6" cx="0.75" cy="0.7" r="0.085" fill="#000000" />
+            </g>
+            <g id="die-9-left-five-pips" transform="matrix(376.721 217.5 0 435 142.279 309.5)">
+              <circle id="die-9-left-five-pips-pip-1" cx="0.25" cy="0.25" r="0.085" fill="#000000" />
+              <circle id="die-9-left-five-pips-pip-2" cx="0.75" cy="0.25" r="0.085" fill="#000000" />
+              <circle id="die-9-left-five-pips-pip-3" cx="0.5" cy="0.5" r="0.085" fill="#000000" />
+              <circle id="die-9-left-five-pips-pip-4" cx="0.25" cy="0.75" r="0.085" fill="#000000" />
+              <circle id="die-9-left-five-pips-pip-5" cx="0.75" cy="0.75" r="0.085" fill="#000000" />
+            </g>
+            <g id="die-9-right-four-pips" transform="matrix(376.721 -217.5 0 435 519 527)">
+              <circle id="die-9-right-four-pips-pip-1" cx="0.25" cy="0.25" r="0.085" fill="#000000" />
+              <circle id="die-9-right-four-pips-pip-2" cx="0.75" cy="0.25" r="0.085" fill="#000000" />
+              <circle id="die-9-right-four-pips-pip-3" cx="0.25" cy="0.75" r="0.085" fill="#000000" />
+              <circle id="die-9-right-four-pips-pip-4" cx="0.75" cy="0.75" r="0.085" fill="#000000" />
+            </g>
+          </g>
+        </g>
+        <defs>
+          <clipPath id="die-9-rounded-cube-clip" clipPathUnits="userSpaceOnUse">
+            <path d="M496.483 105.000 Q519.000 92.000 541.517 105.000 L873.204 296.500 Q895.721 309.500 895.721 335.500 L895.721 718.500 Q895.721 744.500 873.204 757.500 L541.517 949.000 Q519.000 962.000 496.483 949.000 L164.796 757.500 Q142.279 744.500 142.279 718.500 L142.279 335.500 Q142.279 309.500 164.796 296.500 Z" />
+          </clipPath>
+        </defs>
+      </svg>
+      <text x="410.817" y="756.500" font-family="BarbarianRules" font-size="37.500" font-weight="700" font-style="normal" text-anchor="start" fill="white">:</text>
+    </g>
+    <g class="rules-block" data-layout-box="75,786.0,525,37.5" data-font-size="37.5" filter="url(#rules-halo)">
+      <text x="199.490" y="816.000" font-family="BarbarianRules" font-size="37.500" font-weight="700" font-style="normal" text-anchor="start" fill="white">Cura</text>
+      <svg width="40.625" height="37.5" viewBox="0 0 858 792" role="img" aria-labelledby="title description" x="278.0792236328125" y="786.0" aria-label="heal 1">
+        <path id="heal-10-heart-outline" fill="#FFFFFF" d="M429 786 C365 729 0 483 0 276 C0 121 112 2 251 2 C330 2 393 43 429 110 C465 43 528 2 607 2 C746 2 858 121 858 276 C858 483 493 729 429 786 Z" />
+        <path id="heal-10-heart-face" fill="#87DA87" d="M429 746 C357 682 36 458 36 278 C36 143 129 39 251 39 C325 39 383 81 413 140 L429 172 L445 140 C475 81 533 39 607 39 C729 39 822 143 822 278 C822 458 501 682 429 746 Z" />
+        <text id="heal-10-editable-number" data-editable="number" x="417" y="576" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="497.22" font-weight="700" fill="#000000">1</text>
+      </svg>
+      <text x="327.255" y="816.000" font-family="BarbarianRules" font-size="37.500" font-weight="700" font-style="normal" text-anchor="start" fill="white">+</text>
+      <svg width="40.625" height="37.5" viewBox="0 0 858 792" role="img" aria-labelledby="title description" x="353.7689208984375" y="786.0" aria-label="heal 2">
+        <path id="heal-11-heart-outline" fill="#FFFFFF" d="M429 786 C365 729 0 483 0 276 C0 121 112 2 251 2 C330 2 393 43 429 110 C465 43 528 2 607 2 C746 2 858 121 858 276 C858 483 493 729 429 786 Z" />
+        <path id="heal-11-heart-face" fill="#87DA87" d="M429 746 C357 682 36 458 36 278 C36 143 129 39 251 39 C325 39 383 81 413 140 L429 172 L445 140 C475 81 533 39 607 39 C729 39 822 143 822 278 C822 458 501 682 429 746 Z" />
+        <text id="heal-11-editable-number" data-editable="number" x="417" y="576" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="497.22" font-weight="700" fill="#000000">2</text>
+      </svg>
+      <text x="402.945" y="816.000" font-family="BarbarianRules" font-size="37.500" font-weight="700" font-style="normal" text-anchor="start" fill="white">×</text>
+      <use href="#die-heart" x="429.4586181640625" y="786.0" width="37.5" height="37.5" />
+      <text x="466.959" y="816.000" font-family="BarbarianRules" font-size="37.500" font-weight="700" font-style="normal" text-anchor="start" fill="white">.</text>
+    </g>
+  </g>
+</svg>

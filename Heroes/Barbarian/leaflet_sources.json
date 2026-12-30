@@ -1,0 +1,238 @@
+{
+  "front": {
+    "original": "/Users/stareudy/Library/Mobile Documents/com~apple~CloudDocs/STDT Scans/barbleaf1.png",
+    "preserved_reference": "/Users/stareudy/Star Trek Dice Throne/Heroes/Barbarian/art/leaflet_front_scan.png",
+    "native_pixels": [
+      2772,
+      5142
+    ],
+    "orientation_degrees": 180,
+    "working_crop_600dpi": [
+      36,
+      21,
+      2736,
+      5121
+    ],
+    "print_pixels": [
+      1350,
+      2550
+    ],
+    "print_inches": [
+      4.5,
+      8.5
+    ]
+  },
+  "back": {
+    "original": "/Users/stareudy/Library/Mobile Documents/com~apple~CloudDocs/STDT Scans/barbleaf2.png",
+    "preserved_reference": "/Users/stareudy/Star Trek Dice Throne/Heroes/Barbarian/art/leaflet_back_scan.png",
+    "native_pixels": [
+      2778,
+      5142
+    ],
+    "orientation_degrees": 180,
+    "working_crop_600dpi": [
+      39,
+      21,
+      2739,
+      5121
+    ],
+    "print_pixels": [
+      1350,
+      2550
+    ],
+    "print_inches": [
+      4.5,
+      8.5
+    ]
+  },
+  "text_removal": {
+    "edit_regions": {
+      "front_rules": [
+        [
+          35,
+          25,
+          665,
+          170
+        ],
+        [
+          35,
+          195,
+          865,
+          375
+        ],
+        [
+          35,
+          440,
+          665,
+          575
+        ],
+        [
+          35,
+          625,
+          865,
+          1125
+        ]
+      ],
+      "front_legend": [
+        [
+          1108,
+          1705,
+          1278,
+          1762
+        ],
+        [
+          1109,
+          1834,
+          1279,
+          1891
+        ],
+        [
+          1110,
+          1961,
+          1279,
+          2017
+        ],
+        [
+          1147,
+          2088,
+          1244,
+          2143
+        ],
+        [
+          1147,
+          2216,
+          1244,
+          2271
+        ],
+        [
+          1137,
+          2342,
+          1258,
+          2399
+        ],
+        [
+          1269,
+          2440,
+          1313,
+          2484
+        ]
+      ],
+      "back_bio": [
+        [
+          75,
+          1168,
+          500,
+          1990
+        ]
+      ],
+      "back_clarifications": [
+        [
+          560,
+          1170,
+          1250,
+          2100
+        ]
+      ],
+      "back_components": [
+        [
+          72,
+          2314,
+          1220,
+          2465
+        ]
+      ]
+    },
+    "protected_regions": {
+      "front": [
+        [
+          670,
+          0,
+          930,
+          270
+        ],
+        [
+          665,
+          410,
+          930,
+          674
+        ],
+        [
+          965,
+          1640,
+          1088,
+          2440
+        ]
+      ],
+      "back": [
+        [
+          218,
+          1285,
+          446,
+          1338
+        ]
+      ]
+    }
+  },
+  "dust_cleanup": {
+    "front": {
+      "isolated_particles": 149,
+      "affected_pixels": 14762,
+      "total_pixels": 3442500,
+      "preserved_regions": [
+        [
+          670,
+          0,
+          930,
+          270
+        ],
+        [
+          665,
+          410,
+          930,
+          674
+        ],
+        [
+          965,
+          1640,
+          1088,
+          2440
+        ]
+      ]
+    },
+    "back": {
+      "isolated_particles": 113,
+      "affected_pixels": 11118,
+      "total_pixels": 3442500,
+      "preserved_regions": [
+        [
+          218,
+          1285,
+          446,
+          1338
+        ]
+      ]
+    }
+  },
+  "mode": "Built-in image generation for text removal/background reconstruction and spot-cleaning; original artwork preserved outside edit masks.",
+  "complexity_row_reposition": {
+    "shift_pixels": [
+      35,
+      0
+    ],
+    "symbol_pixels_preserved": true,
+    "restoration_image": "exec-d26e814b-f73a-4585-8dfe-aae1068af015.png"
+  },
+  "digital_art_restoration": {
+    "method": "ImageGen smoothing of both full blank backgrounds",
+    "removed": "Print grain, halftone, scanner noise, dust, lint and surface scratches",
+    "generated_sources": {
+      "leaflet.png": "exec-416a4993-1390-4461-9649-0e7d77d67e13.png",
+      "leaflet_back.png": "exec-b9744c38-7416-49f0-91c4-bc9b41249534.png"
+    },
+    "saved_pixels": [
+      1350,
+      2550
+    ],
+    "saved_dpi": 300
+  }
+}
